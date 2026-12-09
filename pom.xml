@@ -39,7 +39,7 @@
         <maven-pmd-plugin.version>3.28.0</maven-pmd-plugin.version>
         <maven-checkstyle-plugin.version>3.6.0</maven-checkstyle-plugin.version>
         <spring-javaformat.version>0.0.48</spring-javaformat.version>
-        <checkstyle.version>10.12.4</checkstyle.version>
+        <checkstyle.version>14.5.0</checkstyle.version>
     </properties>
 
     <licenses>
