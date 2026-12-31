@@ -1,5 +1,13 @@
 = Changelog
 
+== 4.1.4.1 (2026-12-31)
+
+* *Spring Boot 4.1.4* (was 4.1.3), with Tomcat 11.0.30. No change to the starter's own behaviour.
+* *4.1.3.1 never reached Maven Central.* It was tagged and has a GitHub release, but the
+  Central deployment waited for a manual Publish click that never came, so it 404s there.
+  Upgrade from 4.1.1.2. Releases now publish to Central automatically, as in the sibling repos
+  (#53), so a green release means the artifacts are live.
+
 == 4.1.3.1 (2026-11-25)
 
 * *Spring Boot 4.1.3* (was 4.1.1). No change to the starter's own behaviour.
